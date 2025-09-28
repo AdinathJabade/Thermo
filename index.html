@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thermo — Temperature Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">Thermo</div>
+        <nav class="nav">
+          <button class="btn primary" id="open-converter">
+            Open Converter
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Thermo — Convert temperatures instantly</h1>
+            <p class="tagline">
+              Fast, simple conversions between Celsius, Fahrenheit and Kelvin.
+            </p>
+            <div class="hero-ctas">
+              <button class="btn primary" id="cta-open">
+                Try the converter
+              </button>
+              <a class="btn secondary" href="#learn" id="learn-more"
+                >Learn more</a
+              >
+            </div>
+          </div>
+
+          <form
+            id="mini-form"
+            class="hero-demo"
+            id="mini-converter"
+            aria-label="Mini converter"
+          >
+            <label for="hc-value">
+              <span class="sr">Value</span>
+              <input
+                id="hc-value"
+                type="number"
+                step="any"
+                placeholder="Value"
+              />
+            </label>
+            <div class="selects">
+              <select id="hc-from" aria-label="From unit">
+                <option value="C">°C</option>
+                <option value="F">°F</option>
+                <option value="K">K</option>
+              </select>
+              <select id="hc-to" aria-label="To unit">
+                <option value="F">°F</option>
+                <option value="C">°C</option>
+                <option value="K">K</option>
+              </select>
+            </div>
+            <button id="hc-convert" type="submit" class="btn primary small">
+              Convert
+            </button>
+            <div
+              id="hc-result"
+              class="hc-result"
+              aria-live="polite"
+              role="status"
+            >
+              Result
+            </div>
+            <div class="hc-note">Supports °C, °F, K</div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Features section -->
+      <section id="learn" class="features">
+        <div class="container">
+          <h2 class="features-title">Why Thermo?</h2>
+          <div class="features-grid">
+            <div class="feature">
+              <h3>Fast</h3>
+              <p>Get conversions instantly — no waiting, no setup.</p>
+            </div>
+            <div class="feature">
+              <h3>Accurate</h3>
+              <p>Precise formulas used for Celsius, Fahrenheit and Kelvin.</p>
+            </div>
+            <div class="feature">
+              <h3>Simple</h3>
+              <p>
+                Minimal interface so anyone can convert temperatures in seconds.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- next sections go here -->
+      <!-- How it works -->
+      <section class="how-it-works">
+        <div class="container">
+          <h2>How it works</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="step-num">1</div>
+              <h4>Enter a value</h4>
+              <p>Type the temperature you want to convert.</p>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <h4>Choose units</h4>
+              <p>Select the source and target units (°C, °F, K).</p>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <h4>Get the result</h4>
+              <p>
+                Click convert — Thermo shows the converted temperature
+                instantly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Converter -->
+      <section id="converter" class="full-converter">
+        <div class="container">
+          <h2>Full Converter</h2>
+          <div class="converter-grid">
+            <form
+              id="full-form"
+              class="converter-card"
+              aria-label="Full converter"
+            >
+              <label for="value">Value</label>
+              <input
+                id="value"
+                name="value"
+                type="number"
+                step="any"
+                placeholder="e.g. 25"
+              />
+
+              <div class="row-selects">
+                <label
+                  >From
+                  <select id="from">
+                    <option value="C">°C</option>
+                    <option value="F">°F</option>
+                    <option value="K">K</option>
+                  </select>
+                </label>
+                <label
+                  >To
+                  <select id="to">
+                    <option value="F">°F</option>
+                    <option value="C">°C</option>
+                    <option value="K">K</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="converter-actions">
+                <button id="convert-btn" type="submit" class="btn primary">
+                  Convert
+                </button>
+                <button id="swap-btn" type="button" class="btn secondary">
+                  Swap
+                </button>
+                <button
+                  id="clear-btn"
+                  type="button"
+                  class="btn"
+                  style="background: #ef4444; color: #fff"
+                >
+                  Clear
+                </button>
+              </div>
+
+              <div
+                id="result"
+                class="converter-result"
+                aria-live="polite"
+                role="status"
+              >
+                Result will appear here
+              </div>
+            </form>
+
+            <aside class="converter-history">
+              <div class="history-header">
+                <h3>History</h3>
+                <button id="clear-history" class="btn">Clear</button>
+              </div>
+              <ul id="history-list" class="history-list">
+                <!-- history entries -->
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="foot-left">© 2025 Thermo. All rights reserved.</div>
+        <div class="foot-right">
+          <a href="#learn">About</a>
+          <a href="#converter">Converter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

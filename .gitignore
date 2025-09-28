@@ -1,0 +1,29 @@
+# Ignore node modules if you ever add Node-based tooling
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Editor folders
+.vscode/
+.idea/
+
+# Build output
+/dist
+/build
+
+# Python
+__pycache__/
+*.pyc
+
+# Others
+npm-debug.log*
+package-lock.json
+yarn.lock
